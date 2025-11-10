@@ -1,2 +1,0 @@
-# Hackaton
-Proyecto Hackaton documentacion
